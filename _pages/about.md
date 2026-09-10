@@ -12,6 +12,10 @@ I am a fourth-year Ph.D. student at the [School of Data Science](https://sds.fud
 
 I collaborate closely with [Dr. Qingkai Zhang](https://scholars.cityu.edu.hk/en/persons/qzhang793/), [Prof. Nifei Lin](https://sime.sufe.edu.cn/lnf/main.htm), [Prof. Jiaye Teng](https://www.tengjiaye.com), and [Prof. Hao Zeng](https://zenghao-stat.github.io).
 
+## News
+
+* **Sep. 2026:** I will join Tencent Hunyuan as an intern.
+
 ## Research Interests
 
 I am particularly interested in:
