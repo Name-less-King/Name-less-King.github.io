@@ -2,7 +2,7 @@
 permalink: /
 title: "About Me"
 excerpt: "About me"
-description: "Zhiyang Liang is a fourth-year Ph.D. student at Fudan University researching uncertainty quantification, generative modeling, and risk management."
+description: "Zhiyang Liang is a fourth-year Ph.D. student at Fudan University researching large language model evaluation and uncertainty quantification."
 author_profile: true
 redirect_from: 
   - /about/
@@ -20,7 +20,11 @@ I collaborate closely with [Prof. Qingkai Zhang](https://www.cb.cityu.edu.hk/dao
 
 I am particularly interested in:
 
+* Large Language Model Evaluation
 * Uncertainty Quantification (e.g., Conformal Prediction)
+
+### Previous Interests
+
 * Generative Modeling
 * Risk Management
 
