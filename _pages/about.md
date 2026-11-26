@@ -23,7 +23,7 @@ I am particularly interested in:
 * Large Language Model Evaluation
 * Uncertainty Quantification (e.g., Conformal Prediction)
 
-### Previous Interests
+My previous interests include:
 
 * Generative Modeling
 * Risk Management
